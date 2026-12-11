@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Sidebar from "./components/Sidebar";
 import { About, Experience, Projects, Footer } from "./components/Sections";
 import DevCanvas from "./components/DevCanvas";
+import { Analytics } from "@vercel/analytics/react";
 
 // Soft glow that follows the cursor
 function useSpotlight() {
@@ -79,6 +80,8 @@ export default function App() {
           <Footer />
         </main>
       </div>
+
+      <Analytics />
     </>
   );
 }
