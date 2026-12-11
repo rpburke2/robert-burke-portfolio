@@ -88,7 +88,7 @@ export function Footer() {
   return (
     <footer>
       <p>
-        Loosely designed in Figma and coded in Visual Studio Code by yours truly. Built with React and Vite,
+        Designed in Figma and coded in Visual Studio Code by yours truly. Built with React and Vite,
         deployed with Vercel. Set in Bricolage Grotesque and Newsreader.
       </p>
     </footer>
