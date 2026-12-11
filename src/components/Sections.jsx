@@ -42,7 +42,7 @@ export function Experience() {
         })}
       </ol>
       <a className="inline-link" href={profile.resume} target="_blank" rel="noreferrer noopener">
-        View Full Résumé <Arrow />
+        View Full Resume <Arrow />
       </a>
     </section>
   );

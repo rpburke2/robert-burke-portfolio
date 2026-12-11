@@ -4,7 +4,7 @@ export const profile = {
   name: "Robert Burke",
   title: "Front-End Developer & UX/UI Designer",
   tagline: "Curious by nature. Motivated by what could be.",
-  resume: "/Robert_Burke_Resume_.pdf",
+  resume: "/Robert_Burke_Resume.pdf",
   social: [
     { label: "GitHub", href: "https://github.com/rpburke2", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/robert-burke-/", icon: "linkedin" },
