@@ -3,7 +3,7 @@
 export const profile = {
   name: "Robert Burke",
   title: "Front-End Developer & UX/UI Designer",
-  tagline: "I turn complicated workflows into interfaces people can actually use.",
+  tagline: "Curious by nature. Motivated by what could be.",
   resume: "/resume.pdf", // drop your PDF into /public as resume.pdf
   social: [
     { label: "GitHub", href: "https://github.com/rpburke2", icon: "github" },
@@ -12,9 +12,9 @@ export const profile = {
 };
 
 export const about = [
-  "Hi there! I’m Robert, and I like figuring things out. I’m a front-end developer and UX/UI designer who enjoys making complicated things easier and watching an idea turn into something real. I’m happiest working where design and engineering meet, from how an interface looks and feels to how each feature works.",
-  "My path here wasn’t a straight line. I started as a Genius Bar technician at Apple, spent years managing commercial projects, then moved into product work at Aha! Insights, where I led a UX overhaul of the platform and helped bring AI features into the product. Most recently I worked at Rivian, turning recurring customer issues into evidence engineers could act on.",
-  "These days I’m a self-taught developer building on that design foundation with React, TypeScript, and React Native. I learn best by building real things, so the projects below are a good picture of how I work. I’m looking for front-end, web development, UX/UI engineering, and product design roles.",
+  "Hi there! I’m Rob. I love learning and turning ideas into something real. I’m a front-end developer and UX/UI designer who enjoys working where design and engineering meet, making complex workflows easier to understand and use.",
+  "My path here wasn’t exactly linear. I started at Apple, moved into commercial project management, then into product work at Aha! Insights, where I led a UX overhaul and helped shape the platform’s AI features. Most recently, at Rivian, I turned recurring customer issues into actionable feedback for engineering.",
+  "These days, I'm building on my design background with React, TypeScript, and React Native. I enjoy getting into the details, trying things out and seeing what I can make work. I'm especially interested in opportunities that bring design and development together.",
 ];
 
 export const skills = [
@@ -30,7 +30,7 @@ export const experience = [
     company: "Rivian",
     href: "https://rivian.com",
     description:
-      "Investigated complex software and technical issues across 125–200 customer cases each week. Shared case data on recurring problems with Engineering and Field Service to help prioritize fixes, and wrote troubleshooting guides that made hard problems easier for the support team to resolve. Held a 90%+ quality score.",
+      "Handled 125–200 customer cases each week, investigating complex software and technical issues. Identified recurring problems and shared case data with Engineering and Field Service to help prioritize fixes. Also created troubleshooting guides that made difficult issues easier for the support team to resolve. Maintained a 90%+ quality score.",
     tags: ["Jira", "Salesforce", "AWS", "Troubleshooting"],
   },
   {
@@ -48,7 +48,7 @@ export const experience = [
     company: "Premier Commercial Painting",
     href: "https://www.premiercommercialpainting.com/",
     description:
-      "Managed residential and commercial projects from scope to completion, coordinating customers, vendors, crews, schedules, and materials. Contributed to roughly 20% growth in repeat business through steady communication and follow-through.",
+      "Managed residential and commercial projects from initial scope through completion, coordinating customers, vendors, crews, schedules and materials. Helped grow repeat business by roughly 20% through consistent communication and follow-through.",
     tags: ["Project Management", "Client Communication", "CRM", "WFM", "B2B / B2C"],
   },
   {
@@ -57,7 +57,7 @@ export const experience = [
     company: "Apple",
     href: "https://apple.com",
     description:
-      "Diagnosed hardware and software issues, helped customers get the most from their Apple products, and explained complex technical concepts in plain language.",
+      "Troubleshot hardware and software issues, helped customers get more out of their products, and translated technical concepts into straightforward explanations.",
     tags: ["Diagnostics", "Customer Support"],
   },
 ];
@@ -70,7 +70,7 @@ export const projects = [
     github: "https://github.com/rpburke2/vega-practice-management",
     image: "", // e.g. "/images/projects/vega.png"
     description:
-      "Practice management app for independent physical therapy practices. Brings the dashboard, patients, scheduling, referrals, tasks, and reporting into one workspace, with a contextual assistant that simulates AI-style help.",
+      "A practice management app for independent physical therapy practices. Brings patients, scheduling, referrals, tasks, reporting, and day-to-day operations into one workspace, with a contextual assistant that demonstrates AI-style support.",
     tags: ["React", "TypeScript", "Vite", "CSS", "Vercel"],
   },
   {
@@ -79,7 +79,7 @@ export const projects = [
     github: "https://github.com/rpburke2/muvfwd",
     image: "",
     description:
-      "Tech job discovery platform that gathers listings from multiple companies and applicant tracking systems into one searchable place. A TypeScript pipeline collects, validates, and de-duplicates listings. No account needed to browse.",
+      "A tech job discovery platform that brings listings from multiple companies and applicant tracking systems into one searchable place. A TypeScript ingestion pipeline collects, validates, and de-duplicates listings. No account needed to browse.",
     tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Python"],
   },
   {
@@ -88,7 +88,7 @@ export const projects = [
     github: "https://github.com/rpburke2/kinetik-creative-studio",
     image: "",
     description:
-      "Website concept for a creative technology studio, built in plain HTML and CSS with CSS-driven animation. Scored 100 for accessibility on desktop and mobile in Lighthouse.",
+      "A website concept for a creative technology studio, built with plain HTML and CSS. Features CSS-driven animation and scored 100 for accessibility in Lighthouse on both desktop and mobile.",
     tags: ["HTML", "CSS", "Accessibility", "GitHub Pages"],
   },
   {
@@ -97,7 +97,7 @@ export const projects = [
     github: "https://github.com/rpburke2/rally-app",
     image: "",
     description:
-      "Mobile app in active development, built in stages with a focus on structured user workflows and a maintainable front-end.",
+      "A mobile app in active development, built incrementally around structured user workflows and a maintainable front end.",
     tags: ["React Native", "Expo", "NativeWind", "Zustand", "Supabase"],
   },
 ];
