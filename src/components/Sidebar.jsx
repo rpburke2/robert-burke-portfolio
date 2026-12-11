@@ -1,3 +1,4 @@
+
 import { profile } from "../data";
 import { SocialIcon } from "./Icons";
 
@@ -7,26 +8,30 @@ const links = [
   { id: "projects", label: "Projects" },
 ];
 
-export default function Sidebar({ active }) {
+export default function Sidebar({ active, canvas }) {
   return (
     <header className="side">
-      <div>
-        <h1 className="name"><a href="/">{profile.name}</a></h1>
-        <p className="title">{profile.title}</p>
-        <p className="tagline">{profile.tagline}</p>
-        <nav className="nav" aria-label="Sections">
-          <ul>
-            {links.map((l) => (
-              <li key={l.id}>
-                <a href={`#${l.id}`} className={active === l.id ? "active" : ""}>
-                  <span className="nav-line" />
-                  <span className="nav-text">{l.label}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+      <div className="side-main">
+        <div className="side-copy">
+          <h1 className="name"><a href="/">{profile.name}</a></h1>
+          <p className="title">{profile.title}</p>
+          <p className="tagline">{profile.tagline}</p>
+          <nav className="nav" aria-label="Sections">
+            <ul>
+              {links.map((l) => (
+                <li key={l.id}>
+                  <a href={`#${l.id}`} className={active === l.id ? "active" : ""}>
+                    <span className="nav-line" />
+                    <span className="nav-text">{l.label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+        {canvas && <div className="header-canvas">{canvas}</div>}
       </div>
+
       <ul className="social" aria-label="Social media">
         {profile.social.map((s) => (
           <li key={s.label}>

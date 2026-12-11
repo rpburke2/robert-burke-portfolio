@@ -1,6 +1,5 @@
 import { about, skills, experience, projects, profile } from "../data";
 import { Arrow } from "./Icons";
-import DevCanvas from "./DevCanvas";
 
 const Tags = ({ items }) => (
   <ul className="tags" aria-label="Technologies used">
@@ -8,16 +7,17 @@ const Tags = ({ items }) => (
   </ul>
 );
 
-export function About() {
+export function About({ canvas }) {
   return (
     <section id="about" aria-label="About me">
       <h2 className="section-title">About</h2>
-      <DevCanvas />
+      {canvas && <div className="about-canvas">{canvas}</div>}
       {about.map((p, i) => <p key={i}>{p}</p>)}
       <Tags items={skills} />
     </section>
   );
 }
+
 
 export function Experience() {
   return (
