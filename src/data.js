@@ -68,7 +68,7 @@ export const projects = [
     title: "Vega",
     href: "https://vega-practice-management.vercel.app/",
     github: "https://github.com/rpburke2/vega-practice-management",
-    image: "", // e.g. "/images/projects/vega.png"
+    image: "/images/projects/Vega_sc.png",
     description:
       "A practice management app for independent physical therapy practices. Brings patients, scheduling, referrals, tasks, reporting, and day-to-day operations into one workspace, with a contextual assistant that demonstrates AI-style support.",
     tags: ["React", "TypeScript", "Vite", "CSS", "Vercel"],
@@ -77,7 +77,7 @@ export const projects = [
     title: "MuvFwd",
     href: "https://muvfwd.vercel.app/",
     github: "https://github.com/rpburke2/muvfwd",
-    image: "",
+    image: "/images/projects/MuvFwd_sc.png",
     description:
       "A tech job discovery platform that brings listings from multiple companies and applicant tracking systems into one searchable place. A TypeScript ingestion pipeline collects, validates, and de-duplicates listings. No account needed to browse.",
     tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Python"],
@@ -86,7 +86,7 @@ export const projects = [
     title: "Kinetik",
     href: "https://rpburke2.github.io/kinetik-creative-studio/",
     github: "https://github.com/rpburke2/kinetik-creative-studio",
-    image: "",
+    image: "/images/projects/KINETIK_sc.png",
     description:
       "A website concept for a creative technology studio, built with plain HTML and CSS. Features CSS-driven animation and scored 100 for accessibility in Lighthouse on both desktop and mobile.",
     tags: ["HTML", "CSS", "Accessibility", "GitHub Pages"],

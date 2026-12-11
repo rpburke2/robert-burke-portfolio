@@ -49,7 +49,30 @@ export function Experience() {
 }
 
 function Thumb({ project, index }) {
-  if (project.image) return <img src={project.image} alt={`${project.title} screenshot`} loading="lazy" />;
+  if (project.image) {
+    return (
+      <img
+        className="thumb-image"
+        src={project.image}
+        alt={`${project.title} screenshot`}
+        loading="lazy"
+      />
+    );
+  }
+
+  if (project.title === "Rally") {
+    return (
+      <div className="thumb thumb-rally" role="img" aria-label="Rally project under construction">
+        <div className="rally-stripes" />
+        <div className="rally-placeholder">
+          <span className="rally-cone" aria-hidden="true">🚧</span>
+          <strong>UNDER CONSTRUCTION</strong>
+          <span>Something's taking shape.</span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className={`thumb thumb-${index % 4}`} role="img" aria-label={`${project.title} preview placeholder`}>
       <span>{project.title}</span>
